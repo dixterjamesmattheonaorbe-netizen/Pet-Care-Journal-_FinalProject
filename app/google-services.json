@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "758486688078",
+    "project_id": "project-b17a6",
+    "storage_bucket": "project-b17a6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:758486688078:android:486f1286232279e00b7e1f",
+        "android_client_info": {
+          "package_name": "com.example.petcarejournal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDLyTw1oOjDqoBfGYls92Fx0Wv1YTjprts"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

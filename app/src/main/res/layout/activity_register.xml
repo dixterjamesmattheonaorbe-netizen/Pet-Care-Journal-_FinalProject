@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:background="#EFDECD"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="28dp"
+        android:text="REGISTER"
+        android:textAlignment="center"
+        android:textColor="@android:color/black"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:layout_gravity="start"
+        android:text="Email"
+        android:textColor="@android:color/black"
+        android:textStyle="bold"
+        android:textSize="22sp" />
+
+    <EditText
+        android:id="@+id/etEmail"
+        android:layout_width="match_parent"
+        android:layout_height="47dp"
+        android:layout_marginBottom="23dp"
+        android:background="@drawable/rounded_input"
+        android:hint="  Enter your email"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:textColorHint="#FF000000"
+        android:inputType="textEmailAddress" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:layout_gravity="start"
+        android:text="Password"
+        android:textColor="@android:color/black"
+        android:textStyle="bold"
+        android:textSize="22sp" />
+
+    <EditText
+        android:id="@+id/etPassword"
+        android:layout_width="match_parent"
+        android:layout_height="47dp"
+        android:layout_marginBottom="23dp"
+        android:background="@drawable/rounded_input"
+        android:hint="  Enter your password"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:textColorHint="#FF000000"
+        android:inputType="textPassword" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:layout_gravity="start"
+        android:text="Confirm Password"
+        android:textColor="@android:color/black"
+        android:textStyle="bold"
+        android:textSize="22sp" />
+
+    <EditText
+        android:id="@+id/etConfirmPassword"
+        android:layout_width="match_parent"
+        android:layout_height="47dp"
+        android:layout_marginBottom="23dp"
+        android:background="@drawable/rounded_input"
+        android:hint=" Confirm your password"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:textColorHint="#FF000000"
+        android:inputType="textPassword" />
+
+    <Button
+        android:id="@+id/btnRegister"
+        android:layout_width="400dp"
+        android:layout_height="wrap_content"
+        android:text="Register"
+        android:background="@drawable/rounded_input"
+        android:textStyle="bold"
+        app:backgroundTint="#A0522D" />
+
+    <TextView
+    android:id="@+id/tvLogin"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="40dp"
+    android:text="Already have an account? Log In"
+    android:textColor="@android:color/black"
+    android:textSize="20sp" />
+
+</LinearLayout>
